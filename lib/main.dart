@@ -41,8 +41,8 @@ class _AccountPersonState extends State<AccountPerson> {
     setState(() {
       result = """
         Tên: ${nameController.text}
-        Tuổi: ${nameController.text}
-        Địa chỉ: ${nameController.text}
+        Tuổi: ${ageController.text}
+        Địa chỉ: ${addressController.text}
         Giới tính: $gender
       """;
     });
